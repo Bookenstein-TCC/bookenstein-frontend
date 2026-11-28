@@ -1,0 +1,17 @@
+app = "bookenstein-mongo-leticia-176"
+primary_region = "gru"
+
+[build]
+  image = "mongo:7.0-jammy"
+
+[processes]
+  app = "mongod --auth --ipv6 --bind_ip_all"
+
+[[mounts]]
+  source = "mongo_data"
+  destination = "/data/db"
+
+[[vm]]
+  memory = "512mb"
+  cpu_kind = "shared"
+  cpus = 1

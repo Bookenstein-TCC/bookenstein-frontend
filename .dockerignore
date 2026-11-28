@@ -1,0 +1,12 @@
+node_modules
+dist
+.angular
+.git
+.hallmark
+.vscode
+coverage
+*.log
+.env
+.env.*
+.fly
+.playwright-mcp

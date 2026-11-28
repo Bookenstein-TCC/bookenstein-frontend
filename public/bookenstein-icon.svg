@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Bookenstein">
+  <style>
+    :root { --wine: #71363e; --cream: #fff6e5; --gold: #e6b956; }
+    .ground { fill: var(--wine); }
+    .pages { fill: var(--cream); }
+    .spine { fill: none; stroke: var(--wine); stroke-width: 3; stroke-linecap: round; }
+    .bookmark { fill: var(--gold); }
+  </style>
+  <rect class="ground" width="64" height="64" rx="16"/>
+  <path class="pages" d="M10 16c8-3 16-1 22 4 6-5 14-7 22-4v33c-8-3-16-1-22 4-6-5-14-7-22-4Z"/>
+  <path class="spine" d="M32 21v28"/>
+  <path class="bookmark" d="M43 16h6v17l-3-3-3 3Z"/>
+</svg>

@@ -4,6 +4,9 @@
   "scripts": {
     "ng": "ng",
     "start": "ng serve",
+    "docker:up": "docker compose --project-directory ../../bookenstein-backend up -d --build",
+    "docker:stop": "docker compose --project-directory ../../bookenstein-backend stop",
+    "docker:logs": "docker compose --project-directory ../../bookenstein-backend logs -f --tail=100",
     "build": "ng build",
     "watch": "ng build --watch --configuration development",
     "test": "ng test"

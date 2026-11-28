@@ -1,0 +1,28 @@
+﻿/* Hallmark · shape: app screen · genre: playful · theme: custom, user visual references · redesign: restyle · signature: burgundy reading garden · v2.0.0 */
+/* Hallmark · pre-emit critique: reference palette carried through library controls and forms; all API wiring preserved. */
+:host { display: block; max-width: 1440px; margin: 28px auto; background: var(--color-paper); border-radius: 28px; }
+.container, .topbar { max-width: 1240px; margin-inline: auto; padding-inline: 40px; }
+.topbar { display: flex; align-items: center; gap: 48px; min-height: 104px; }
+.brand { display: flex; align-items: center; gap: 12px; font: 700 32px var(--font-display); letter-spacing: -1px; text-decoration: none; }
+.brand svg { width: 33px; height: 33px; }
+.brand-period { margin-left: -8px; }
+.topbar nav { flex: 1; }
+.nav-link { border: 0; border-bottom: 2px solid var(--color-accent); background: none; padding: 12px 0; font-size: 14px; color: var(--color-ink); }
+.account { display: flex; align-items: center; gap: 12px; background: none; border: 0; color: var(--color-ink); font-size: 14px; max-width: 220px; }
+.account > span:last-child { overflow: hidden; text-overflow: ellipsis; }
+.avatar { display: grid; place-items: center; width: 40px; height: 40px; border-radius: 50%; background: var(--color-paper-3); flex-shrink: 0; }
+.intro { position: relative; display: flex; align-items: center; justify-content: space-between; gap: 40px; margin-top: 8px; padding: 48px 56px 64px; color: var(--color-accent-ink); background: var(--color-plum); border-radius: 24px 24px 4px 4px; }
+.intro::after { content: ''; position: absolute; height: 20px; bottom: -10px; left: 0; right: 0; background: radial-gradient(ellipse at 50% 0, var(--color-plum) 70%, transparent 72%) 0 0 / 40px 20px repeat-x; }
+h1 { font: 700 64px/.98 var(--font-display); letter-spacing: -2px; }
+.intro p { color: var(--color-accent-ink); margin-top: 24px; max-width: 370px; font-size: 15px; }
+.intro-side { display: grid; justify-items: center; gap: 16px; text-align: center; font: 700 23px/1.1 var(--font-display); transform: rotate(6deg); }
+.hero-flower { width: 100px; height: 100px; color: var(--color-paper); }
+.corner-flower { position: absolute; width: 36px; height: 36px; right: 36px; top: 24px; color: var(--color-pink); }
+.section-heading { display: flex; justify-content: space-between; align-items: center; gap: 20px; padding-top: 56px; }
+.heading-line { display: flex; gap: 16px; align-items: baseline; flex-wrap: wrap; }
+h2 { font: 700 34px/1.2 var(--font-display); }
+.count { color: var(--color-muted); font-size: 13px; }
+.skip { position: fixed; top: -100px; left: 20px; padding: 12px; z-index: 1000; background: var(--color-accent); color: var(--color-accent-ink); }
+.skip:focus-visible { top: 20px; }
+@media (max-width: 1000px) { :host { margin: 16px; } .container, .topbar { padding-inline: 28px; } .topbar { gap: 24px; } h1 { font-size: 52px; } .intro { padding-inline: 32px; } .intro-side { font-size: 20px; } .hero-flower { width: 72px; height: 72px; } .filters { flex-wrap: wrap; } .search { flex-basis: 100%; } .book-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (max-width: 600px) { :host { margin: 8px; border-radius: 20px; } .container, .topbar { padding-inline: 16px; } .topbar { flex-wrap: wrap; gap: 12px; padding-block: 20px; } .brand { font-size: 26px; flex: 1; } .brand svg { width: 26px; height: 26px; } .topbar nav { order: 3; flex-basis: 100%; } .topbar .quiet { padding-inline: 12px; font-size: 12px; } .account > span:last-child { display: none; } .intro { padding: 40px 24px; } h1 { font-size: 40px; letter-spacing: -1px; } .intro p { font-size: 14px; margin-top: 20px; } .intro-side { display: none; } .corner-flower { width: 24px; height: 24px; right: 16px; top: 12px; } .section-heading { align-items: start; padding-top: 40px; } h2 { font-size: 26px; } .section-heading .primary { font-size: 12px; padding-inline: 12px; } .filters > select { flex: 1; min-width: 0; width: 40%; } .more-filters { width: 100%; } .filter-popover { position: static; width: 100%; } .welcome-state { padding-inline: 20px; } .welcome-state h3 { font-size: 25px; } .desktop-break { display: none; } .reading-note { flex-wrap: wrap; } .note-detail { margin-left: 0; flex-basis: 100%; } .footer { margin-top: 24px; flex-wrap: wrap; } .book-grid { grid-template-columns: minmax(0, 1fr); } .book-title-block { min-height: 100px; } dialog { padding: 20px; } .form-grid { grid-template-columns: minmax(0, 1fr); } .progress-form { flex-wrap: wrap; } .notice { align-items: start; flex-direction: column; } }

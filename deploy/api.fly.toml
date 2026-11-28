@@ -1,0 +1,22 @@
+app = "bookenstein-api-leticia-176"
+primary_region = "gru"
+
+[build]
+  dockerfile = "../../../bookenstein-backend/Dockerfile"
+
+[env]
+  SERVER_ADDRESS = "::"
+  JAVA_TOOL_OPTIONS = "-XX:MaxRAMPercentage=65.0"
+
+[checks]
+  [checks.api]
+    type = "tcp"
+    port = 8080
+    interval = "15s"
+    timeout = "5s"
+    grace_period = "60s"
+
+[[vm]]
+  memory = "512mb"
+  cpu_kind = "shared"
+  cpus = 1
